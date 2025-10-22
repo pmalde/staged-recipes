@@ -1,0 +1,6 @@
+# Minimal EDABot recipe for generating a starter script
+# This is NOT a conda recipe; it's for EDABot codegen
+
+ticker: SPY
+period: 6mo
+interval: 1d
